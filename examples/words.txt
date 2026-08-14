@@ -1,0 +1,12 @@
+listen
+silent
+enlist
+stone
+notes
+tones
+banana
+cat
+act
+tac
+dog
+river
